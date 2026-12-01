@@ -9,6 +9,13 @@ public class SimOpBanc {
         Queue<Operacion> cola = new ArrayDeque<>();
         Deque<Operacion> pila = new ArrayDeque<>();
         ArrayList<Operacion> historial = new ArrayList<>();
+
+        System.out.println("====================================");
+        System.out.println("Simulador de Operaciones Bancarias");
+        System.out.println("====================================");
+        System.out.println("Por: Equipo 9");
+        System.out.println();
+
         while ( opcion != 8){
             System.out.println("Que operacion quieres hacer \n" +
                     "1)Deposito\n" +
